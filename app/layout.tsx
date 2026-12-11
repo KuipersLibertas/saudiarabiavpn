@@ -10,7 +10,7 @@ const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: "Saudi Arabia VPN - Fast, Secure & Private VPN",
-  description: "Unblock content, protect your privacy, and browse anonymously with Saudi Arabia VPN. Specialized servers for the Middle East.",
+  description: "Unblock content, hide your IP address and protect your connection on public Wi-Fi with Saudi Arabia VPN. Specialized servers for the Middle East.",
   icons: {
     icon: '/app_icon.jpg',
   },
