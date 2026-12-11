@@ -9,7 +9,7 @@ const Footer = () => {
                     <div className="col-span-1 md:col-span-1">
                         <span className="font-bold text-2xl tracking-tight mb-4 block">Saudi Arabia VPN</span>
                         <p className="text-white/80 text-sm mb-4">
-                            Secure, fast, and private internet access for everyone. Unblock content and stay anonymous.
+                            Fast, encrypted internet access for everyone. Unblock content and protect your connection on public Wi-Fi.
                         </p>
                         <div className="flex gap-3">
                             <a

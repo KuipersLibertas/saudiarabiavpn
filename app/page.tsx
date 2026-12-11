@@ -27,13 +27,13 @@ export default function Home() {
     },
     {
       icon: Shield,
-      title: "Privacy & Anonymity",
-      description: "Keep your internet privacy safe and surf securely without being tracked."
+      title: "Encrypted Connection",
+      description: "Your traffic is encrypted between your device and our VPN server, so your network provider can't see what you browse."
     },
     {
       icon: Lock,
       title: "IP Protection",
-      description: "Protect your IP and physical address from tracking and surveillance."
+      description: "Websites and apps see the IP address of our VPN server instead of your own."
     },
     {
       icon: Zap,
@@ -48,7 +48,7 @@ export default function Home() {
     {
       icon: Smartphone,
       title: "Versatile Compatibility",
-      description: "Works across Android phones, tablets, and PCs seamlessly."
+      description: "Available for iPhone, iPad and Android phones and tablets."
     }
   ];
 
@@ -61,7 +61,7 @@ export default function Home() {
         "Ad-supported",
         "Basic server access",
         "Standard speed",
-        "Limited bandwidth"
+        "Daily time limit"
       ],
       cta: "Get Started",
       highlighted: false
@@ -74,7 +74,7 @@ export default function Home() {
         "Ad-free experience",
         "All premium servers",
         "Maximum speed",
-        "Unlimited bandwidth",
+        "No time limit",
         "Priority support"
       ],
       cta: "Go Premium",
@@ -89,7 +89,7 @@ export default function Home() {
     },
     {
       question: "Is Saudi Arabia VPN really free?",
-      answer: "Yes! We offer a free version with ad support. You can also upgrade to Premium for an ad-free experience with unlimited bandwidth."
+      answer: "Yes! We offer a free version with ad support. You can also upgrade to Premium for an ad-free experience with no time limit."
     },
     {
       question: "Which countries do you have servers in?",
@@ -97,11 +97,11 @@ export default function Home() {
     },
     {
       question: "Is my data safe?",
-      answer: "Absolutely. We use military-grade encryption and maintain a strict no-logs policy to ensure your privacy and security."
+      answer: "Your connection is encrypted with OpenVPN, and we don't log the websites you visit or the content of your traffic. Note that a VPN doesn't make you anonymous: websites you sign in to still know who you are. Read our Privacy Policy for exactly what we do and don't collect."
     },
     {
       question: "Can I use it on multiple devices?",
-      answer: "Yes, Saudi Arabia VPN works on Android phones, tablets, and PCs. Premium users can connect multiple devices simultaneously."
+      answer: "Saudi Arabia VPN is available for iPhone, iPad and Android phones and tablets. Install the app on each device you want to protect."
     }
   ];
 
@@ -117,7 +117,7 @@ export default function Home() {
                 Unlock the Internet with <span className="text-app-green">Saudi Arabia VPN</span>
               </h1>
               <p className="text-lg md:text-xl text-slate-dark/80 mb-8 max-w-2xl">
-                Experience fast, secure, and private internet access. Specialized servers for the Middle East with military-grade encryption.
+                Fast, encrypted internet access with one tap. Specialized servers for the Middle East.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
                 <a
