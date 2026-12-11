@@ -61,7 +61,7 @@ export default function Home() {
         "Ad-supported",
         "Basic server access",
         "Standard speed",
-        "Limited bandwidth"
+        "Daily time limit"
       ],
       cta: "Get Started",
       highlighted: false
