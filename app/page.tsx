@@ -74,7 +74,7 @@ export default function Home() {
         "Ad-free experience",
         "All premium servers",
         "Maximum speed",
-        "Unlimited bandwidth",
+        "No time limit",
         "Priority support"
       ],
       cta: "Go Premium",
@@ -89,7 +89,7 @@ export default function Home() {
     },
     {
       question: "Is Saudi Arabia VPN really free?",
-      answer: "Yes! We offer a free version with ad support. You can also upgrade to Premium for an ad-free experience with unlimited bandwidth."
+      answer: "Yes! We offer a free version with ad support. You can also upgrade to Premium for an ad-free experience with no time limit."
     },
     {
       question: "Which countries do you have servers in?",
