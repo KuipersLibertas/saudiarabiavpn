@@ -40,6 +40,12 @@ export const HELP_LOCALES: Record<string, HelpLocale> = {
         "body": "Try another server first — a single server can be busy or temporarily down, and switching is faster than any other fix. Open Server location, pick a different country, and connect again. If no server works, turn Wi-Fi off and try mobile data (or the other way round): the problem is usually the network, not the app. Still nothing? Restart your device, then try once more. Most connection failures are caused by the network you are on, which is why changing network or server solves the large majority of them."
       },
       {
+        "id": "server_shows_wrong_country",
+        "title": "PUBG, MiniChat or another app says I'm not in Saudi Arabia",
+        "summary": "For apps that need a Saudi IP address, choose a Jeddah server yourself.",
+        "body": "Connect to a Jeddah server. PUBG, MiniChat and other apps that need a Saudi IP address work best there, because our Jeddah servers are physically in Saudi Arabia. Jeddah servers are Premium, but without a subscription you can still use them for a limited time after watching a video ad. Open Server location and choose Jeddah yourself: the automatic choice looks for the fastest server, not for a Saudi one. Then close the app or game completely and open it again. Some of our Riyadh servers are located in Europe and use an IP address that is registered in Riyadh. They are fine for everyday use, but some services see them as being in France, and waiting does not change that. There is nothing to fix on your device. An app can also look at your GPS location, SIM card or account region, which a VPN does not change, so we cannot promise that every app will accept the connection."
+      },
+      {
         "id": "keeps_dropping",
         "title": "The connection keeps dropping",
         "summary": "You connect successfully, then get disconnected again.",
@@ -88,12 +94,6 @@ export const HELP_LOCALES: Record<string, HelpLocale> = {
         "body": "Streaming services are required by their licences to show content per country, so they invest heavily in detecting VPN traffic and blocking it. This affects every VPN, not just this app, and a server that works today may be detected tomorrow. Trying a different server sometimes helps, but no VPN can promise access to a particular streaming service, and we cannot guarantee it."
       },
       {
-        "id": "server_shows_wrong_country",
-        "title": "A site or game says I'm not in Saudi Arabia",
-        "summary": "Our Riyadh and Jeddah servers are in Saudi Arabia, but the databases other services look you up in can lag behind.",
-        "body": "Websites and games cannot see where you are. They take your IP address and look it up in a geolocation database they license from a third party, and those databases are updated on their own schedule. Blocks of IP addresses are reassigned between providers from time to time, and when that happens the public records can keep showing the previous location for days, occasionally weeks. During that window our Riyadh and Jeddah servers are physically in Saudi Arabia while some services still read them as somewhere else. It is also why one site shows the right country and another does not at the same moment: they use different databases, updated at different times. There is nothing to fix on your device, and it is not a sign the server has moved. Connecting through the other Saudi city often helps, because Riyadh and Jeddah use different address ranges, and the records catch up on their own."
-      },
-      {
         "id": "free_time_limit",
         "title": "Your free connection time ran out",
         "summary": "Free servers include a set amount of connection time each day.",
@@ -120,6 +120,12 @@ export const HELP_LOCALES: Record<string, HelpLocale> = {
         "title": "التطبيق لا يتصل",
         "summary": "محاولات الاتصال تفشل أو لا تنتهي أبدًا.",
         "body": "جرّب خادمًا آخر أولًا — قد يكون خادم بعينه مزدحمًا أو متوقفًا مؤقتًا، والتبديل أسرع من أي حل آخر. افتح موقع الخادم، واختر دولة مختلفة، ثم أعد الاتصال. إذا لم يعمل أي خادم، أوقف شبكة Wi-Fi واستخدم بيانات الهاتف (أو العكس): فالمشكلة عادةً في الشبكة وليست في التطبيق. ما زال الأمر كما هو؟ أعد تشغيل جهازك ثم حاول مرة أخرى. معظم حالات فشل الاتصال سببها الشبكة التي تستخدمها، ولهذا فإن تغيير الشبكة أو الخادم يحل الغالبية العظمى منها."
+      },
+      {
+        "id": "server_shows_wrong_country",
+        "title": "ببجي أو ميني شات أو تطبيق آخر يقول إنني لست في السعودية",
+        "summary": "للتطبيقات التي تحتاج إلى عنوان IP سعودي، اختر خادم جدة بنفسك.",
+        "body": "اتصل بخادم في جدة. تعمل ببجي (PUBG) وميني شات (MiniChat) والتطبيقات الأخرى التي تحتاج إلى عنوان IP سعودي بأفضل شكل هناك، لأن خوادمنا في جدة موجودة فعليًا داخل السعودية. خوادم جدة ضمن بريميوم، لكن يمكنك استخدامها لفترة محدودة من دون اشتراك بعد مشاهدة إعلان فيديو. افتح «موقع الخادم» واختر جدة بنفسك: فالاختيار التلقائي يبحث عن أسرع خادم، لا عن خادم سعودي. بعد ذلك أغلق التطبيق أو اللعبة تمامًا ثم افتحها من جديد. بعض خوادمنا في الرياض موجودة في أوروبا وتستخدم عنوان IP مسجَّلًا في الرياض. وهي مناسبة للاستخدام اليومي، لكن بعض الخدمات تراها في فرنسا، والانتظار لا يغيّر ذلك. لا يوجد شيء لإصلاحه على جهازك. وقد يتحقق التطبيق أيضًا من موقع GPS أو شريحة SIM أو منطقة حسابك، وهي أمور لا يغيّرها VPN، لذلك لا يمكننا أن نعدك بأن كل تطبيق سيقبل الاتصال."
       },
       {
         "id": "keeps_dropping",
@@ -170,12 +176,6 @@ export const HELP_LOCALES: Record<string, HelpLocale> = {
         "body": "تُلزم التراخيص خدمات البث بعرض المحتوى حسب الدولة، لذا تستثمر كثيرًا في اكتشاف حركة VPN وحجبها. هذا يؤثر على كل شبكات VPN وليس هذا التطبيق وحده، وقد يُكتشف غدًا خادم يعمل اليوم. تجربة خادم آخر تساعد أحيانًا، لكن لا يمكن لأي VPN أن يَعِد بالوصول إلى خدمة بث بعينها، ولا يمكننا ضمان ذلك."
       },
       {
-        "id": "server_shows_wrong_country",
-        "title": "موقع أو لعبة تقول إنني لست في السعودية",
-        "summary": "خوادمنا في الرياض وجدة موجودة فعليًا في السعودية، لكن قواعد البيانات التي تعتمد عليها الخدمات الأخرى قد تتأخر في التحديث.",
-        "body": "المواقع والألعاب لا ترى مكانك فعليًا. إنها تأخذ عنوان IP الخاص بك وتبحث عنه في قاعدة بيانات لتحديد المواقع تشتريها من طرف ثالث، وهذه القواعد تُحدَّث وفق جدولها الخاص. تُنقل كتل عناوين IP بين مزودي الخدمة من حين لآخر، وعندها قد تستمر السجلات العامة في إظهار الموقع السابق أيامًا، وأحيانًا أسابيع. خلال هذه الفترة تكون خوادمنا في الرياض وجدة موجودة فعليًا داخل السعودية بينما ما زالت بعض الخدمات تقرؤها على أنها في مكان آخر. ولهذا أيضًا يعرض موقعٌ الدولةَ الصحيحة بينما لا يعرضها آخر في اللحظة نفسها: فكل منهما يستخدم قاعدة بيانات مختلفة حُدِّثت في وقت مختلف. لا يوجد شيء لإصلاحه على جهازك، وهذا لا يعني أن الخادم انتقل. غالبًا ما يفيد الاتصال عبر المدينة السعودية الأخرى، لأن الرياض وجدة تستخدمان نطاقات عناوين مختلفة، كما أن السجلات تُصحَّح من تلقاء نفسها مع الوقت."
-      },
-      {
         "id": "free_time_limit",
         "title": "انتهى وقت الاتصال المجاني",
         "summary": "تتضمن الخوادم المجانية قدرًا محددًا من وقت الاتصال كل يوم.",
@@ -202,6 +202,12 @@ export const HELP_LOCALES: Record<string, HelpLocale> = {
         "title": "অ্যাপটি সংযুক্ত হচ্ছে না",
         "summary": "সংযোগের চেষ্টা ব্যর্থ হয় বা কখনও শেষ হয় না।",
         "body": "প্রথমে অন্য একটি সার্ভার চেষ্টা করুন — একটি নির্দিষ্ট সার্ভার ব্যস্ত বা সাময়িকভাবে বন্ধ থাকতে পারে, আর সার্ভার বদলানো অন্য যেকোনো সমাধানের চেয়ে দ্রুত। সার্ভার লোকেশন খুলুন, অন্য একটি দেশ বেছে নিন এবং আবার সংযোগ করুন। যদি কোনো সার্ভারই কাজ না করে, Wi-Fi বন্ধ করে মোবাইল ডেটা ব্যবহার করুন (বা উল্টোটা): সমস্যা সাধারণত নেটওয়ার্কের, অ্যাপের নয়। তবুও কাজ হচ্ছে না? ডিভাইসটি রিস্টার্ট করে আরেকবার চেষ্টা করুন। অধিকাংশ সংযোগ ব্যর্থতার কারণ আপনি যে নেটওয়ার্কে আছেন সেটিই, তাই নেটওয়ার্ক বা সার্ভার বদলালেই বেশিরভাগ সমস্যার সমাধান হয়ে যায়।"
+      },
+      {
+        "id": "server_shows_wrong_country",
+        "title": "PUBG, MiniChat বা অন্য কোনো অ্যাপ বলছে আমি সৌদি আরবে নেই",
+        "summary": "যেসব অ্যাপে সৌদি IP ঠিকানা লাগে, সেগুলোর জন্য নিজে জেদ্দা সার্ভার বেছে নিন।",
+        "body": "জেদ্দার একটি সার্ভারে সংযোগ করুন। PUBG, MiniChat এবং সৌদি IP ঠিকানা লাগে এমন অন্যান্য অ্যাপ সেখানেই সবচেয়ে ভালো কাজ করে, কারণ আমাদের জেদ্দা সার্ভারগুলো বাস্তবেই সৌদি আরবে আছে। জেদ্দা সার্ভারগুলো প্রিমিয়াম, তবে সাবস্ক্রিপশন ছাড়াও একটি ভিডিও বিজ্ঞাপন দেখে সীমিত সময়ের জন্য ব্যবহার করতে পারেন। “সার্ভারের অবস্থান” খুলে নিজে জেদ্দা বেছে নিন: স্বয়ংক্রিয় নির্বাচন সবচেয়ে দ্রুত সার্ভার খোঁজে, সৌদি সার্ভার নয়। এরপর অ্যাপ বা গেমটি পুরোপুরি বন্ধ করে আবার খুলুন। আমাদের কিছু রিয়াদ সার্ভার ইউরোপে অবস্থিত এবং রিয়াদে নিবন্ধিত IP ঠিকানা ব্যবহার করে। দৈনন্দিন ব্যবহারের জন্য সেগুলো ঠিক আছে, কিন্তু কিছু সেবা সেগুলোকে ফ্রান্সে দেখে, আর অপেক্ষা করলেও তা বদলায় না। আপনার ডিভাইসে ঠিক করার কিছু নেই। কোনো অ্যাপ আপনার GPS অবস্থান, সিম কার্ড বা অ্যাকাউন্টের অঞ্চলও দেখতে পারে, যা VPN বদলায় না, তাই প্রতিটি অ্যাপ সংযোগটি গ্রহণ করবে এমন প্রতিশ্রুতি আমরা দিতে পারি না।"
       },
       {
         "id": "keeps_dropping",
@@ -252,12 +258,6 @@ export const HELP_LOCALES: Record<string, HelpLocale> = {
         "body": "লাইসেন্সের কারণে স্ট্রিমিং সেবাগুলোকে দেশভিত্তিকভাবে কনটেন্ট দেখাতে হয়, তাই তারা VPN ট্র্যাফিক শনাক্ত ও আটকাতে বিপুল বিনিয়োগ করে। এটি কেবল এই অ্যাপ নয়, সব VPN-এর ক্ষেত্রেই প্রযোজ্য, আর আজ যে সার্ভার কাজ করছে কাল সেটি শনাক্ত হয়ে যেতে পারে। অন্য সার্ভার চেষ্টা করলে কখনও কাজ হয়, তবে কোনো VPN-ই নির্দিষ্ট কোনো স্ট্রিমিং সেবায় প্রবেশের প্রতিশ্রুতি দিতে পারে না, আর আমরাও তার নিশ্চয়তা দিতে পারি না।"
       },
       {
-        "id": "server_shows_wrong_country",
-        "title": "কোনো সাইট বা গেম বলছে আমি সৌদি আরবে নেই",
-        "summary": "আমাদের রিয়াদ ও জেদ্দা সার্ভার সৌদি আরবেই আছে, তবে অন্য সেবাগুলো যে ডেটাবেসে খোঁজে সেটি পিছিয়ে থাকতে পারে।",
-        "body": "ওয়েবসাইট আর গেম আসলে আপনি কোথায় আছেন তা দেখতে পায় না। তারা আপনার IP ঠিকানা নিয়ে তৃতীয় পক্ষ থেকে নেওয়া একটি জিওলোকেশন ডেটাবেসে খোঁজ করে, আর সেই ডেটাবেসগুলো নিজেদের সময়সূচি অনুযায়ী হালনাগাদ হয়। IP ঠিকানার ব্লক মাঝেমধ্যে এক সেবাদাতা থেকে আরেকজনের কাছে হস্তান্তরিত হয়, আর তখন প্রকাশ্য রেকর্ডে আগের অবস্থানটাই কয়েক দিন — কখনও কয়েক সপ্তাহ — দেখাতে থাকতে পারে। ওই সময়টুকুতে আমাদের রিয়াদ ও জেদ্দা সার্ভার বাস্তবে সৌদি আরবেই থাকে, যদিও কিছু সেবা সেগুলোকে অন্য কোথাও বলে পড়ে। এ কারণেই একই সময়ে একটি সাইট সঠিক দেশ দেখায় আর আরেকটি দেখায় না: তারা ভিন্ন ডেটাবেস ব্যবহার করে, যেগুলো ভিন্ন সময়ে হালনাগাদ হয়েছে। আপনার ডিভাইসে ঠিক করার কিছু নেই, আর এর মানে এই নয় যে সার্ভার সরে গেছে। অন্য সৌদি শহরটি দিয়ে সংযোগ করলে প্রায়ই কাজ হয়, কারণ রিয়াদ ও জেদ্দা আলাদা ঠিকানা-পরিসর ব্যবহার করে, এবং রেকর্ডগুলো সময়ের সঙ্গে নিজে থেকেই ঠিক হয়ে যায়।"
-      },
-      {
         "id": "free_time_limit",
         "title": "আপনার ফ্রি সংযোগ সময় শেষ হয়ে গেছে",
         "summary": "ফ্রি সার্ভারে প্রতিদিন নির্দিষ্ট পরিমাণ সংযোগ সময় থাকে।",
@@ -284,6 +284,12 @@ export const HELP_LOCALES: Record<string, HelpLocale> = {
         "title": "Die App verbindet sich nicht",
         "summary": "Verbindungsversuche schlagen fehl oder werden nie fertig.",
         "body": "Probieren Sie zuerst einen anderen Server — ein einzelner Server kann ausgelastet oder vorübergehend nicht erreichbar sein, und ein Wechsel geht schneller als jede andere Lösung. Öffnen Sie Serverstandort, wählen Sie ein anderes Land und verbinden Sie erneut. Wenn kein Server funktioniert, schalten Sie WLAN aus und nutzen Sie mobile Daten (oder umgekehrt): meist liegt es am Netzwerk, nicht an der App. Hilft das nicht, starten Sie Ihr Gerät neu und versuchen Sie es nochmals. Die meisten Verbindungsfehler verursacht das Netzwerk, in dem Sie sich befinden — deshalb löst ein Wechsel von Netzwerk oder Server die große Mehrheit davon."
+      },
+      {
+        "id": "server_shows_wrong_country",
+        "title": "PUBG, MiniChat oder eine andere App sagt, ich sei nicht in Saudi-Arabien",
+        "summary": "Wählen Sie für Apps, die eine saudische IP-Adresse brauchen, selbst einen Server in Dschidda.",
+        "body": "Verbinden Sie sich mit einem Server in Dschidda. PUBG, MiniChat und andere Apps, die eine saudische IP-Adresse brauchen, funktionieren dort am besten, denn unsere Server in Dschidda stehen tatsächlich in Saudi-Arabien. Dschidda gehört zu Premium, doch auch ohne Abo können Sie es für begrenzte Zeit nutzen, wenn Sie eine Videoanzeige ansehen. Öffnen Sie „Serverstandort“ und wählen Sie Dschidda selbst aus: Die automatische Auswahl sucht den schnellsten Server, nicht einen saudischen. Schließen Sie danach die App oder das Spiel vollständig und öffnen Sie es erneut. Einige unserer Riad-Server stehen in Europa und nutzen eine in Riad registrierte IP-Adresse. Für den Alltag sind sie gut geeignet, doch manche Dienste sehen sie in Frankreich, und Abwarten ändert daran nichts. Auf Ihrem Gerät ist nichts zu beheben. Eine App kann auch Ihren GPS-Standort, Ihre SIM-Karte oder Ihre Kontoregion prüfen, die ein VPN nicht ändert. Deshalb können wir nicht versprechen, dass jede App die Verbindung akzeptiert."
       },
       {
         "id": "keeps_dropping",
@@ -334,12 +340,6 @@ export const HELP_LOCALES: Record<string, HelpLocale> = {
         "body": "Streamingdienste müssen ihre Inhalte lizenzbedingt länderweise ausspielen und investieren deshalb viel in das Erkennen und Blockieren von VPN-Verkehr. Das betrifft jedes VPN, nicht nur diese App, und ein Server, der heute funktioniert, kann morgen erkannt sein. Ein anderer Server hilft manchmal, aber kein VPN kann den Zugang zu einem bestimmten Streamingdienst zusichern, und wir können ihn nicht garantieren."
       },
       {
-        "id": "server_shows_wrong_country",
-        "title": "Eine Website oder ein Spiel sagt, ich sei nicht in Saudi-Arabien",
-        "summary": "Unsere Server in Riad und Dschidda stehen in Saudi-Arabien, doch die Datenbanken, in denen andere Dienste Sie nachschlagen, hinken manchmal hinterher.",
-        "body": "Websites und Spiele können nicht sehen, wo Sie sind. Sie nehmen Ihre IP-Adresse und schlagen sie in einer Geolokalisierungs-Datenbank nach, die sie von Dritten lizenzieren — und diese Datenbanken werden nach einem eigenen Zeitplan aktualisiert. IP-Adressblöcke werden von Zeit zu Zeit zwischen Anbietern neu vergeben, und dann können die öffentlichen Einträge noch tage-, gelegentlich wochenlang den vorherigen Standort anzeigen. In dieser Zeit stehen unsere Server in Riad und Dschidda physisch in Saudi-Arabien, während manche Dienste sie noch anderswo verorten. Deshalb zeigt auch die eine Seite das richtige Land und die andere im selben Moment nicht: Sie nutzen unterschiedliche Datenbanken mit unterschiedlichen Aktualisierungen. Auf Ihrem Gerät ist nichts zu beheben, und es bedeutet nicht, dass der Server umgezogen wäre. Oft hilft die Verbindung über die jeweils andere saudische Stadt, denn Riad und Dschidda nutzen verschiedene Adressbereiche — und die Einträge holen von selbst auf."
-      },
-      {
         "id": "free_time_limit",
         "title": "Ihre kostenlose Verbindungszeit ist aufgebraucht",
         "summary": "Kostenlose Server enthalten täglich ein festes Zeitkontingent.",
@@ -366,6 +366,12 @@ export const HELP_LOCALES: Record<string, HelpLocale> = {
         "title": "ऐप कनेक्ट नहीं हो रहा",
         "summary": "कनेक्शन के प्रयास विफल हो जाते हैं या कभी पूरे नहीं होते।",
         "body": "पहले कोई दूसरा सर्वर आज़माएँ — कोई एक सर्वर व्यस्त या कुछ समय के लिए बंद हो सकता है, और सर्वर बदलना बाकी सभी उपायों से तेज़ है। सर्वर लोकेशन खोलें, कोई दूसरा देश चुनें और फिर से कनेक्ट करें। अगर कोई भी सर्वर काम न करे, तो Wi-Fi बंद करके मोबाइल डेटा आज़माएँ (या इसका उल्टा): समस्या आमतौर पर नेटवर्क की होती है, ऐप की नहीं। फिर भी नहीं चला? डिवाइस को रीस्टार्ट करें और एक बार और कोशिश करें। अधिकांश कनेक्शन विफलताओं की वजह वही नेटवर्क होता है जिस पर आप हैं, इसीलिए नेटवर्क या सर्वर बदलने से उनमें से ज़्यादातर ठीक हो जाती हैं।"
+      },
+      {
+        "id": "server_shows_wrong_country",
+        "title": "PUBG, MiniChat या कोई दूसरा ऐप कहता है कि मैं सऊदी अरब में नहीं हूँ",
+        "summary": "जिन ऐप्स को सऊदी IP पता चाहिए, उनके लिए खुद जेद्दा सर्वर चुनें।",
+        "body": "जेद्दा के किसी सर्वर से कनेक्ट करें। PUBG, MiniChat और सऊदी IP पता माँगने वाले दूसरे ऐप वहीं सबसे अच्छा काम करते हैं, क्योंकि हमारे जेद्दा सर्वर वास्तव में सऊदी अरब में हैं। जेद्दा सर्वर प्रीमियम हैं, लेकिन सदस्यता के बिना भी आप एक वीडियो विज्ञापन देखकर सीमित समय के लिए उनका उपयोग कर सकते हैं। “सर्वर स्थान” खोलें और जेद्दा खुद चुनें: अपने-आप होने वाला चुनाव सबसे तेज़ सर्वर ढूँढता है, सऊदी सर्वर नहीं। फिर ऐप या गेम को पूरी तरह बंद करके दोबारा खोलें। हमारे कुछ रियाद सर्वर यूरोप में हैं और रियाद में पंजीकृत IP पते का उपयोग करते हैं। रोज़मर्रा के इस्तेमाल के लिए वे ठीक हैं, लेकिन कुछ सेवाएँ उन्हें फ़्रांस में देखती हैं, और इंतज़ार करने से यह नहीं बदलता। आपके डिवाइस में ठीक करने को कुछ नहीं है। कोई ऐप आपकी GPS लोकेशन, सिम कार्ड या खाते का क्षेत्र भी देख सकता है, जिन्हें VPN नहीं बदलता, इसलिए हम यह वादा नहीं कर सकते कि हर ऐप कनेक्शन स्वीकार करेगा।"
       },
       {
         "id": "keeps_dropping",
@@ -416,12 +422,6 @@ export const HELP_LOCALES: Record<string, HelpLocale> = {
         "body": "लाइसेंस के कारण स्ट्रीमिंग सेवाओं को सामग्री देश के अनुसार दिखानी होती है, इसलिए वे VPN ट्रैफ़िक पहचानने और रोकने में बहुत निवेश करती हैं। यह हर VPN पर लागू होता है, सिर्फ़ इस ऐप पर नहीं, और जो सर्वर आज चलता है वह कल पहचाना जा सकता है। कभी-कभी दूसरा सर्वर मदद करता है, लेकिन कोई भी VPN किसी ख़ास स्ट्रीमिंग सेवा तक पहुँच का वादा नहीं कर सकता, और हम इसकी गारंटी नहीं दे सकते।"
       },
       {
-        "id": "server_shows_wrong_country",
-        "title": "कोई वेबसाइट या गेम कहता है कि मैं सऊदी अरब में नहीं हूँ",
-        "summary": "हमारे रियाद और जेद्दा सर्वर सऊदी अरब में ही हैं, लेकिन जिन डेटाबेस में दूसरी सेवाएँ आपको खोजती हैं, वे पीछे रह सकते हैं।",
-        "body": "वेबसाइटें और गेम यह नहीं देख पाते कि आप कहाँ हैं। वे आपका IP पता लेकर उसे किसी तीसरे पक्ष से ली गई जियोलोकेशन डेटाबेस में खोजते हैं, और वे डेटाबेस अपने-अपने समय पर अपडेट होते हैं। IP पतों के ब्लॉक समय-समय पर एक प्रदाता से दूसरे को हस्तांतरित होते हैं, और तब सार्वजनिक रिकॉर्ड कई दिनों तक — कभी-कभी हफ़्तों तक — पिछला स्थान ही दिखाते रह सकते हैं। उस दौरान हमारे रियाद और जेद्दा सर्वर भौतिक रूप से सऊदी अरब में ही होते हैं, जबकि कुछ सेवाएँ उन्हें कहीं और का पढ़ती हैं। इसी वजह से एक ही समय पर कोई साइट सही देश दिखाती है और दूसरी नहीं: दोनों अलग-अलग डेटाबेस इस्तेमाल करती हैं, जो अलग-अलग समय पर अपडेट हुए हैं। आपके डिवाइस में ठीक करने को कुछ नहीं है, और इसका मतलब यह नहीं कि सर्वर कहीं और चला गया। दूसरे सऊदी शहर से जुड़ना अक्सर मदद करता है, क्योंकि रियाद और जेद्दा अलग-अलग एड्रेस रेंज इस्तेमाल करते हैं, और रिकॉर्ड समय के साथ अपने आप सही हो जाते हैं।"
-      },
-      {
         "id": "free_time_limit",
         "title": "आपका मुफ़्त कनेक्शन समय समाप्त हो गया",
         "summary": "मुफ़्त सर्वर में हर दिन तय मात्रा में कनेक्शन समय मिलता है।",
@@ -448,6 +448,12 @@ export const HELP_LOCALES: Record<string, HelpLocale> = {
         "title": "Aplikasi tidak bisa terhubung",
         "summary": "Upaya koneksi gagal atau tidak pernah selesai.",
         "body": "Coba server lain terlebih dahulu — satu server bisa saja penuh atau sedang bermasalah, dan berpindah server lebih cepat daripada solusi lain. Buka Lokasi server, pilih negara lain, lalu hubungkan kembali. Jika tidak ada server yang berhasil, matikan Wi-Fi dan gunakan data seluler (atau sebaliknya): masalahnya biasanya pada jaringan, bukan aplikasi. Masih belum berhasil? Mulai ulang perangkat Anda, lalu coba sekali lagi. Sebagian besar kegagalan koneksi disebabkan oleh jaringan yang Anda gunakan, itulah sebabnya mengganti jaringan atau server menyelesaikan sebagian besar di antaranya."
+      },
+      {
+        "id": "server_shows_wrong_country",
+        "title": "PUBG, MiniChat, atau aplikasi lain bilang saya tidak berada di Arab Saudi",
+        "summary": "Untuk aplikasi yang memerlukan alamat IP Saudi, pilih sendiri server Jeddah.",
+        "body": "Hubungkan ke server Jeddah. PUBG, MiniChat, dan aplikasi lain yang memerlukan alamat IP Saudi bekerja paling baik di sana, karena server Jeddah kami secara fisik berada di Arab Saudi. Server Jeddah termasuk Premium, tetapi tanpa langganan pun Anda bisa memakainya untuk waktu terbatas setelah menonton iklan video. Buka Lokasi server dan pilih Jeddah sendiri: pilihan otomatis mencari server tercepat, bukan server Saudi. Setelah itu tutup aplikasi atau game sepenuhnya, lalu buka lagi. Sebagian server Riyadh kami berada di Eropa dan memakai alamat IP yang terdaftar di Riyadh. Server itu baik untuk pemakaian sehari-hari, tetapi beberapa layanan melihatnya berada di Prancis, dan menunggu tidak mengubah hal itu. Tidak ada yang perlu diperbaiki di perangkat Anda. Aplikasi juga bisa memeriksa lokasi GPS, kartu SIM, atau wilayah akun Anda, yang tidak diubah oleh VPN, jadi kami tidak bisa menjanjikan bahwa setiap aplikasi akan menerima koneksi ini."
       },
       {
         "id": "keeps_dropping",
@@ -498,12 +504,6 @@ export const HELP_LOCALES: Record<string, HelpLocale> = {
         "body": "Layanan streaming diwajibkan lisensinya untuk menayangkan konten per negara, sehingga mereka berinvestasi besar untuk mendeteksi dan memblokir lalu lintas VPN. Ini berlaku untuk semua VPN, bukan hanya aplikasi ini, dan server yang berfungsi hari ini bisa terdeteksi besok. Mencoba server lain kadang membantu, tetapi tidak ada VPN yang bisa menjanjikan akses ke layanan streaming tertentu, dan kami tidak dapat menjaminnya."
       },
       {
-        "id": "server_shows_wrong_country",
-        "title": "Situs atau game bilang saya tidak berada di Arab Saudi",
-        "summary": "Server kami di Riyadh dan Jeddah berada di Arab Saudi, tetapi basis data yang dipakai layanan lain bisa tertinggal.",
-        "body": "Situs web dan game tidak bisa melihat lokasi Anda. Mereka mengambil alamat IP Anda dan mencarinya di basis data geolokasi yang dilisensikan dari pihak ketiga, dan basis data itu diperbarui menurut jadwalnya sendiri. Blok alamat IP sesekali dialihkan antar penyedia, dan ketika itu terjadi catatan publik bisa tetap menampilkan lokasi sebelumnya selama berhari-hari, kadang berminggu-minggu. Dalam rentang itu server kami di Riyadh dan Jeddah secara fisik berada di Arab Saudi sementara sebagian layanan masih membacanya sebagai tempat lain. Itu juga sebabnya satu situs menampilkan negara yang benar dan situs lain tidak pada saat yang sama: keduanya memakai basis data berbeda yang diperbarui pada waktu berbeda. Tidak ada yang perlu diperbaiki di perangkat Anda, dan ini bukan tanda server berpindah. Menghubungkan lewat kota Saudi yang satunya sering membantu, karena Riyadh dan Jeddah memakai rentang alamat yang berbeda, dan catatannya akan menyusul dengan sendirinya."
-      },
-      {
         "id": "free_time_limit",
         "title": "Waktu koneksi gratis Anda habis",
         "summary": "Server gratis menyertakan sejumlah waktu koneksi setiap hari.",
@@ -530,6 +530,12 @@ export const HELP_LOCALES: Record<string, HelpLocale> = {
         "title": "O aplicativo não conecta",
         "summary": "As tentativas de conexão falham ou nunca terminam.",
         "body": "Experimente outro servidor primeiro — um servidor pode estar cheio ou temporariamente fora do ar, e trocar é mais rápido do que qualquer outra solução. Abra Localização do servidor, escolha outro país e conecte novamente. Se nenhum servidor funcionar, desligue o Wi-Fi e use os dados móveis (ou o contrário): o problema costuma ser a rede, não o aplicativo. Ainda nada? Reinicie o aparelho e tente de novo. A maioria das falhas de conexão vem da rede em que você está, por isso trocar de rede ou de servidor resolve a grande maioria delas."
+      },
+      {
+        "id": "server_shows_wrong_country",
+        "title": "PUBG, MiniChat ou outro app diz que não estou na Arábia Saudita",
+        "summary": "Para apps que precisam de um endereço IP saudita, escolha você mesmo um servidor de Jidá.",
+        "body": "Conecte-se a um servidor de Jidá. PUBG, MiniChat e outros apps que precisam de um endereço IP saudita funcionam melhor ali, porque nossos servidores de Jidá ficam fisicamente na Arábia Saudita. Os servidores de Jidá são Premium, mas mesmo sem assinatura você pode usá-los por tempo limitado depois de assistir a um anúncio em vídeo. Abra Local do servidor e escolha Jidá você mesmo: a escolha automática procura o servidor mais rápido, não um saudita. Depois feche o app ou jogo por completo e abra de novo. Alguns dos nossos servidores de Riade ficam na Europa e usam um endereço IP registrado em Riade. Eles servem bem para o dia a dia, mas alguns serviços os veem na França, e esperar não muda isso. Não há nada a corrigir no seu aparelho. Um app também pode verificar sua localização por GPS, seu chip ou a região da sua conta, que uma VPN não altera, por isso não podemos prometer que todos os apps aceitarão a conexão."
       },
       {
         "id": "keeps_dropping",
@@ -580,12 +586,6 @@ export const HELP_LOCALES: Record<string, HelpLocale> = {
         "body": "Os serviços de streaming são obrigados por suas licenças a exibir conteúdo por país, por isso investem muito em detectar e bloquear tráfego de VPN. Isso afeta todas as VPNs, não só este aplicativo, e um servidor que funciona hoje pode ser detectado amanhã. Tentar outro servidor às vezes ajuda, mas nenhuma VPN pode prometer acesso a um serviço de streaming específico, e não podemos garanti-lo."
       },
       {
-        "id": "server_shows_wrong_country",
-        "title": "Um site ou jogo diz que não estou na Arábia Saudita",
-        "summary": "Nossos servidores de Riade e Jidá ficam na Arábia Saudita, mas as bases de dados que outros serviços consultam podem estar desatualizadas.",
-        "body": "Sites e jogos não conseguem ver onde você está. Eles pegam o seu endereço IP e o consultam em uma base de dados de geolocalização licenciada de terceiros, e essas bases são atualizadas no ritmo de cada fornecedor. Blocos de endereços IP são transferidos entre provedores de tempos em tempos e, quando isso acontece, os registros públicos podem continuar mostrando a localização anterior por dias, às vezes semanas. Nesse período nossos servidores de Riade e Jidá estão fisicamente na Arábia Saudita enquanto alguns serviços ainda os leem como estando em outro lugar. É também por isso que um site mostra o país certo e outro não no mesmo momento: eles usam bases diferentes, atualizadas em momentos diferentes. Não há nada a corrigir no seu aparelho, e isso não significa que o servidor mudou de lugar. Conectar pela outra cidade saudita costuma ajudar, porque Riade e Jidá usam faixas de endereços diferentes, e os registros se atualizam sozinhos com o tempo."
-      },
-      {
         "id": "free_time_limit",
         "title": "Seu tempo de conexão gratuito acabou",
         "summary": "Os servidores gratuitos incluem uma quantidade de tempo por dia.",
@@ -612,6 +612,12 @@ export const HELP_LOCALES: Record<string, HelpLocale> = {
         "title": "Приложение не подключается",
         "summary": "Попытки подключения завершаются ошибкой или зависают.",
         "body": "Сначала попробуйте другой сервер — отдельный сервер может быть перегружен или временно недоступен, а смена сервера быстрее любого другого решения. Откройте «Расположение сервера», выберите другую страну и подключитесь снова. Если ни один сервер не работает, выключите Wi-Fi и используйте мобильный интернет (или наоборот): обычно дело в сети, а не в приложении. Не помогло? Перезагрузите устройство и попробуйте ещё раз. Большинство сбоев подключения вызвано сетью, в которой вы находитесь, поэтому смена сети или сервера решает подавляющее большинство из них."
+      },
+      {
+        "id": "server_shows_wrong_country",
+        "title": "PUBG, MiniChat или другое приложение пишет, что я не в Саудовской Аравии",
+        "summary": "Для приложений, которым нужен саудовский IP-адрес, выберите сервер в Джидде вручную.",
+        "body": "Подключитесь к серверу в Джидде. PUBG, MiniChat и другие приложения, которым нужен саудовский IP-адрес, лучше всего работают именно там, потому что наши серверы в Джидде физически находятся в Саудовской Аравии. Серверы в Джидде относятся к Премиум, но и без подписки ими можно пользоваться ограниченное время, посмотрев видеорекламу. Откройте «Расположение сервера» и выберите Джидду вручную: автоматический выбор ищет самый быстрый сервер, а не саудовский. Затем полностью закройте приложение или игру и откройте снова. Некоторые наши серверы в Эр-Рияде расположены в Европе и используют IP-адрес, зарегистрированный в Эр-Рияде. Для повседневных задач они подходят, но некоторые сервисы видят их во Франции, и ожидание этого не изменит. На вашем устройстве чинить нечего. Приложение может также проверять геопозицию GPS, SIM-карту или регион аккаунта, которые VPN не меняет, поэтому мы не можем обещать, что каждое приложение примет подключение."
       },
       {
         "id": "keeps_dropping",
@@ -662,12 +668,6 @@ export const HELP_LOCALES: Record<string, HelpLocale> = {
         "body": "Лицензии обязывают стриминговые сервисы показывать контент по странам, поэтому они вкладывают много сил в обнаружение и блокировку VPN-трафика. Это касается любого VPN, а не только этого приложения, и сервер, работающий сегодня, завтра может быть распознан. Иногда помогает другой сервер, но ни один VPN не может обещать доступ к конкретному стриминговому сервису, и мы не можем это гарантировать."
       },
       {
-        "id": "server_shows_wrong_country",
-        "title": "Сайт или игра пишет, что я не в Саудовской Аравии",
-        "summary": "Наши серверы в Эр-Рияде и Джидде находятся в Саудовской Аравии, но базы данных, по которым вас определяют другие сервисы, обновляются с задержкой.",
-        "body": "Сайты и игры не видят, где вы находитесь. Они берут ваш IP-адрес и ищут его в базе геолокации, купленной у стороннего поставщика, а такие базы обновляются по собственному графику. Блоки IP-адресов время от времени передаются от одного провайдера другому, и тогда публичные записи могут ещё несколько дней, а иногда и недель, показывать прежнее местоположение. В этот период наши серверы в Эр-Рияде и Джидде физически находятся в Саудовской Аравии, хотя некоторые сервисы по-прежнему определяют их иначе. По той же причине один сайт показывает верную страну, а другой в тот же момент — нет: они используют разные базы, обновлённые в разное время. На вашем устройстве чинить нечего, и это не значит, что сервер переехал. Часто помогает подключение через другой саудовский город, поскольку Эр-Рияд и Джидда используют разные диапазоны адресов, а записи со временем обновляются сами."
-      },
-      {
         "id": "free_time_limit",
         "title": "Бесплатное время подключения закончилось",
         "summary": "Бесплатные серверы включают определённое время подключения в день.",
@@ -694,6 +694,12 @@ export const HELP_LOCALES: Record<string, HelpLocale> = {
         "title": "Ứng dụng không kết nối được",
         "summary": "Các lần thử kết nối thất bại hoặc không bao giờ hoàn tất.",
         "body": "Hãy thử một máy chủ khác trước — một máy chủ có thể đang quá tải hoặc tạm thời ngừng hoạt động, và việc đổi máy chủ nhanh hơn mọi cách khác. Mở Vị trí máy chủ, chọn một quốc gia khác rồi kết nối lại. Nếu không máy chủ nào hoạt động, hãy tắt Wi-Fi và dùng dữ liệu di động (hoặc ngược lại): vấn đề thường nằm ở mạng chứ không phải ứng dụng. Vẫn không được? Khởi động lại thiết bị rồi thử lần nữa. Phần lớn lỗi kết nối là do mạng bạn đang dùng, nên việc đổi mạng hoặc đổi máy chủ giải quyết được đa số trường hợp."
+      },
+      {
+        "id": "server_shows_wrong_country",
+        "title": "PUBG, MiniChat hoặc ứng dụng khác nói rằng tôi không ở Ả Rập Xê Út",
+        "summary": "Với ứng dụng cần địa chỉ IP Ả Rập Xê Út, hãy tự chọn máy chủ Jeddah.",
+        "body": "Hãy kết nối tới một máy chủ Jeddah. PUBG, MiniChat và các ứng dụng khác cần địa chỉ IP Ả Rập Xê Út hoạt động tốt nhất ở đó, vì các máy chủ Jeddah của chúng tôi thực sự đặt tại Ả Rập Xê Út. Máy chủ Jeddah thuộc gói Premium, nhưng không cần đăng ký bạn vẫn có thể dùng trong thời gian giới hạn sau khi xem một quảng cáo video. Mở Vị trí máy chủ và tự chọn Jeddah: chế độ chọn tự động tìm máy chủ nhanh nhất, không phải máy chủ ở Ả Rập Xê Út. Sau đó đóng hẳn ứng dụng hoặc trò chơi rồi mở lại. Một số máy chủ Riyadh của chúng tôi đặt tại châu Âu và dùng địa chỉ IP đăng ký ở Riyadh. Chúng phù hợp cho nhu cầu hằng ngày, nhưng một số dịch vụ nhận ra chúng ở Pháp, và chờ đợi cũng không thay đổi điều đó. Không có gì cần sửa trên thiết bị của bạn. Ứng dụng cũng có thể kiểm tra vị trí GPS, thẻ SIM hoặc khu vực tài khoản của bạn, những thứ mà VPN không thay đổi, nên chúng tôi không thể hứa rằng mọi ứng dụng đều chấp nhận kết nối."
       },
       {
         "id": "keeps_dropping",
@@ -744,12 +750,6 @@ export const HELP_LOCALES: Record<string, HelpLocale> = {
         "body": "Giấy phép buộc các dịch vụ phát trực tuyến phải phân phối nội dung theo từng quốc gia, nên họ đầu tư rất nhiều vào việc phát hiện và chặn lưu lượng VPN. Điều này ảnh hưởng tới mọi VPN chứ không riêng ứng dụng này, và một máy chủ hôm nay dùng được thì ngày mai có thể bị phát hiện. Thử máy chủ khác đôi khi có ích, nhưng không VPN nào có thể hứa hẹn truy cập được một dịch vụ phát trực tuyến cụ thể, và chúng tôi không thể bảo đảm điều đó."
       },
       {
-        "id": "server_shows_wrong_country",
-        "title": "Một trang web hoặc trò chơi nói rằng tôi không ở Ả Rập Xê Út",
-        "summary": "Máy chủ Riyadh và Jeddah của chúng tôi đặt tại Ả Rập Xê Út, nhưng cơ sở dữ liệu mà các dịch vụ khác tra cứu có thể cập nhật chậm.",
-        "body": "Các trang web và trò chơi không nhìn thấy bạn đang ở đâu. Họ lấy địa chỉ IP của bạn và tra trong một cơ sở dữ liệu định vị mua từ bên thứ ba, và những cơ sở dữ liệu đó được cập nhật theo lịch riêng của họ. Các khối địa chỉ IP thỉnh thoảng được chuyển giao giữa các nhà cung cấp, và khi điều đó xảy ra, hồ sơ công khai có thể vẫn hiển thị vị trí cũ trong nhiều ngày, đôi khi nhiều tuần. Trong khoảng thời gian đó, máy chủ Riyadh và Jeddah của chúng tôi thực sự nằm tại Ả Rập Xê Út trong khi một số dịch vụ vẫn đọc ra nơi khác. Đó cũng là lý do một trang hiển thị đúng quốc gia còn trang khác thì không, ngay cùng một thời điểm: họ dùng các cơ sở dữ liệu khác nhau, cập nhật vào những thời điểm khác nhau. Không có gì cần sửa trên thiết bị của bạn, và điều này không có nghĩa là máy chủ đã chuyển đi. Kết nối qua thành phố Ả Rập Xê Út còn lại thường có ích, vì Riyadh và Jeddah dùng các dải địa chỉ khác nhau, và hồ sơ sẽ tự cập nhật theo thời gian."
-      },
-      {
         "id": "free_time_limit",
         "title": "Thời gian kết nối miễn phí đã hết",
         "summary": "Máy chủ miễn phí có một lượng thời gian kết nối mỗi ngày.",
@@ -776,6 +776,12 @@ export const HELP_LOCALES: Record<string, HelpLocale> = {
         "title": "应用无法连接",
         "summary": "连接尝试失败或始终无法完成。",
         "body": "请先换一个服务器——单个服务器可能繁忙或临时故障，而更换服务器比其他任何方法都快。打开「服务器位置」，选择另一个国家，然后重新连接。如果所有服务器都不行，请关闭 Wi-Fi 改用移动数据（或反过来）：问题通常出在网络而不是应用。仍然不行？重启设备后再试一次。大多数连接失败都源于您所在的网络，这也是更换网络或服务器能解决其中绝大多数问题的原因。"
+      },
+      {
+        "id": "server_shows_wrong_country",
+        "title": "PUBG、MiniChat 或其他应用说我不在沙特阿拉伯",
+        "summary": "对于需要沙特 IP 地址的应用，请自行选择吉达服务器。",
+        "body": "请连接吉达服务器。PUBG、MiniChat 以及其他需要沙特 IP 地址的应用在那里效果最好，因为我们的吉达服务器确实位于沙特阿拉伯境内。吉达服务器属于高级服务器，但即使没有订阅，您也可以在观看一段视频广告后限时使用。打开“服务器位置”，自行选择吉达：自动选择寻找的是最快的服务器，而不是沙特的服务器。然后完全关闭该应用或游戏，再重新打开。我们的部分利雅得服务器位于欧洲，使用在利雅得注册的 IP 地址。它们适合日常使用，但有些服务会将其识别为位于法国，等待也不会改变这一点。您的设备上没有什么需要修复。应用还可能检查您的 GPS 位置、SIM 卡或账户地区，而 VPN 不会改变这些，因此我们无法保证每个应用都会接受该连接。"
       },
       {
         "id": "keeps_dropping",
@@ -824,12 +830,6 @@ export const HELP_LOCALES: Record<string, HelpLocale> = {
         "title": "某个流媒体服务无法使用",
         "summary": "大型流媒体平台会主动检测并屏蔽 VPN。",
         "body": "流媒体服务受授权条款约束，必须按国家分发内容，因此投入大量资源检测并屏蔽 VPN 流量。这影响所有 VPN，并非仅限本应用，今天可用的服务器明天可能就被识别。换一个服务器有时会有帮助，但没有任何 VPN 能承诺访问某个特定的流媒体服务，我们也无法保证。"
-      },
-      {
-        "id": "server_shows_wrong_country",
-        "title": "某个网站或游戏说我不在沙特阿拉伯",
-        "summary": "我们的利雅得和吉达服务器确实位于沙特阿拉伯，但其他服务所查询的数据库可能更新滞后。",
-        "body": "网站和游戏无法真正看到您身在何处。它们取用您的 IP 地址，到从第三方获得授权的地理定位数据库中查询，而这些数据库各按自己的节奏更新。IP 地址段会不时在运营商之间转让，发生之后，公开记录可能还会继续显示此前的位置，持续数天、偶尔数周。在此期间，我们的利雅得和吉达服务器在实际位置上仍在沙特阿拉伯，而部分服务仍将其读作别处。这也解释了为何同一时刻一个网站显示正确的国家、另一个却不然：它们使用的是不同的数据库，更新时间也不同。您的设备上没有什么需要修复，这也不代表服务器迁移了。改用另一座沙特城市连接往往会有帮助，因为利雅得和吉达使用不同的地址段，而相关记录会随时间自行更正。"
       },
       {
         "id": "free_time_limit",
